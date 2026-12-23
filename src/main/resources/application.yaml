@@ -1,3 +1,11 @@
 spring:
   application:
     name: keka-machine-coding
+
+server:
+  port: 8080
+
+logging:
+  level:
+    root: INFO
+    com.example.kekamachinecoding: DEBUG
